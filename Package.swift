@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "MRZ",
-            targets: ["MRZStage"]),
+            targets: ["MRZ"]),
     ],
     targets: [
         .binaryTarget(
-            name: "MRZStage",
-            url: "https://pods.regulaforensics.com/Stage/MRZStage/9.12.22392/DocumentReaderCoreStage_mrz_9.12.22392.zip",
-            checksum: "f75a8a5cb56fc8d9b8cca861a850ca077b2f6022b4de9470eae3fc5e15069466"),
+            name: "MRZ",
+            url: "https://pods.regulaforensics.com/MRZ/9.12.22409/DocumentReaderCore_mrz_9.12.22409.zip",
+            checksum: "14298b3a7bbbaca4fa3a464d59588efe2bfc3e9b1539aa7d4fd25561b328d418"),
     ]
 )
